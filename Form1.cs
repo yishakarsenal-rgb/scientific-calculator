@@ -123,7 +123,6 @@ namespace scientific_calculator
             }
         }
 
-        // --- SCIENTIFIC FUNCTIONS ---
         private void btnSin_Click(object sender, EventArgs e)
         {
             double val = double.Parse(txtDisplay.Text);
