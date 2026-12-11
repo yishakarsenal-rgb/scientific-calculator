@@ -64,7 +64,6 @@ namespace scientific_calculator
         private void btnDiv_Click(object sender, EventArgs e) { SetOperator("/"); }
         private void btnPower_Click(object sender, EventArgs e) { SetOperator("^"); }
 
-        // --- EQUALS BUTTON (=) ---
         private void btnEqual_Click(object sender, EventArgs e)
         {
             double secondNumber = double.Parse(txtDisplay.Text);
