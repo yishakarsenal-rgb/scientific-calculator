@@ -34,7 +34,6 @@ namespace scientific_calculator
             isNewEntry = true;
         }
 
-        // --- NUMBER BUTTONS ---
         private void btn0_Click(object sender, EventArgs e) { AppendNumber("0"); }
         private void btn1_Click(object sender, EventArgs e) { AppendNumber("1"); }
         private void btn2_Click(object sender, EventArgs e) { AppendNumber("2"); }
