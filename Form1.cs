@@ -27,7 +27,6 @@ namespace scientific_calculator
             }
         }
 
-        // Helper method for two-number operators (+, -, *, /, x^y)
         private void SetOperator(string op)
         {
             firstNumber = double.Parse(txtDisplay.Text);
