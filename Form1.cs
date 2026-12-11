@@ -102,7 +102,6 @@ namespace scientific_calculator
             isNewEntry = true;
         }
 
-        // --- CLEAR (C) & BACKSPACE (⌫) ---
         private void btnClear_Click(object sender, EventArgs e)
         {
             txtDisplay.Text = "0";
