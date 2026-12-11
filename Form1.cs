@@ -58,7 +58,6 @@ namespace scientific_calculator
             }
         }
 
-        // --- BASIC & POWER OPERATORS ---
         private void btnAdd_Click(object sender, EventArgs e) { SetOperator("+"); }
         private void btnSub_Click(object sender, EventArgs e) { SetOperator("-"); }
         private void btnMul_Click(object sender, EventArgs e) { SetOperator("*"); }
