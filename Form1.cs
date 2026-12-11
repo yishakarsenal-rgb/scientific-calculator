@@ -14,7 +14,6 @@ namespace scientific_calculator
             InitializeComponent();
         }
 
-        // Helper method for number buttons (0-9)
         private void AppendNumber(string num)
         {
             if (txtDisplay.Text == "0" || isNewEntry)
