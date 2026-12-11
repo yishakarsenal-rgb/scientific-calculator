@@ -45,7 +45,6 @@ namespace scientific_calculator
         private void btn8_Click(object sender, EventArgs e) { AppendNumber("8"); }
         private void btn9_Click(object sender, EventArgs e) { AppendNumber("9"); }
 
-        // --- DECIMAL POINT ---
         private void btnDot_Click(object sender, EventArgs e)
         {
             if (isNewEntry)
